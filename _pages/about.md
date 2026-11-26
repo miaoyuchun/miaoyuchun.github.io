@@ -46,7 +46,7 @@ My research focuses on understanding and improving the **stability of reinforcem
 # 📝 Selected Publications 
 
 [1] <span style="color: #0D4884;">When to Stop Reusing: Dynamic Gradient Gating for Sample-Efficient RLVR</span><br>
-&emsp;&emsp;**First author** · ICLR 2027 Under Review (**334**) · [Paper](https://arxiv.org/abs/2605.19425)
+&emsp;&emsp;**First author** · ICLR 2027 Under Review (**Rating: 334**) · [Paper](https://arxiv.org/abs/2605.19425)
 
 [2] <span style="color: #0D4884;">DORA: A Scalable Asynchronous Reinforcement Learning System for Language Model Training</span><br>
 &emsp;&emsp;**Co-first author** · NeurIPS 2026 · **Deployed in LongCat production training** · [Paper](https://arxiv.org/abs/2604.26256)
