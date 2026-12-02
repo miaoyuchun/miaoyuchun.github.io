@@ -61,7 +61,7 @@ My research focuses on understanding and improving the **stability of reinforcem
 &emsp;&emsp;**First author** · Under review · [Paper](https://arxiv.org/abs/2510.13694) · [Code](https://github.com/miaoyuchun/InfoRM)
 
 [6] <span style="color: #0D4884;">HyperSIGMA: Hyperspectral Intelligence Comprehension Foundation Model</span><br>
-&emsp;&emsp;**Co-first author** · IEEE TPAMI 2025 · <b><font color="red">ESI Hot Paper (Top 0.1%)</font></b> · **350+ citations** · [Paper](https://ieeexplore.ieee.org/document/10949864) · [Code](https://github.com/WHU-Sigma/HyperSIGMA)
+&emsp;&emsp;**Co-first author** · IEEE TPAMI 2025 · <b><font color="red">ESI Hot Paper (Top 0.1%)</font></b> · <b><font color="red">350+ citations</font></b> · [Paper](https://ieeexplore.ieee.org/document/10949864) · [Code](https://github.com/WHU-Sigma/HyperSIGMA)
 
 [7] <span style="color: #0D4884;">DDS2M: Self-Supervised Denoising Diffusion Spatio-Spectral Model for Hyperspectral Image Restoration</span><br>
 &emsp;&emsp;**First author** · ICCV 2023 · <b><font color="red">110+ citations</font></b> · [Paper](https://openaccess.thecvf.com/content/ICCV2023/html/Miao_DDS2M_Self-Supervised_Denoising_Diffusion_Spatio-Spectral_Model_for_Hyperspectral_Image_Restoration_ICCV_2023_paper.html) · [Code](https://github.com/miaoyuchun/DDS2M)
