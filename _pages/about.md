@@ -46,52 +46,31 @@ My research focuses on understanding and improving the **stability of reinforcem
 # 📝 Selected Publications 
 
 [1] <span style="color: #0D4884;">When to Stop Reusing: Dynamic Gradient Gating for Sample-Efficient RLVR</span><br>
-&emsp;&emsp;**First author** · ICLR 2027 Under Review (**Rating: 334**) · [Paper](https://arxiv.org/abs/2605.19425)
+&emsp;&emsp;**First author** · ICLR 2027 Under Review (<b><font color="red">Rating: 334</font></b>) · [Paper](https://arxiv.org/abs/2605.19425)
 
 [2] <span style="color: #0D4884;">DORA: A Scalable Asynchronous Reinforcement Learning System for Language Model Training</span><br>
-&emsp;&emsp;**Co-first author** · NeurIPS 2026 · **Deployed in LongCat production training** · [Paper](https://arxiv.org/abs/2604.26256)
+&emsp;&emsp;**Co-first author** · NeurIPS 2026 · <b><font color="red">Deployed in LongCat production training</font></b> · [Paper](https://arxiv.org/abs/2604.26256)
 
 [3] <span style="color: #0D4884;">The Energy Loss Phenomenon in RLHF: A New Perspective on Mitigating Reward Hacking</span><br>
 &emsp;&emsp;**First author** · ICML 2025 · [Paper](https://icml.cc/virtual/2025/poster/46294) · [Code](https://github.com/miaoyuchun/Energy-Loss-Phenomenon)
 
 [4] <span style="color: #0D4884;">InfoRM: Mitigating Reward Hacking in RLHF via Information-Theoretic Reward Modeling</span><br>
-&emsp;&emsp;**First author** · NeurIPS 2024 · **130+ citations** · [Paper](https://nips.cc/virtual/2024/poster/96739) · [Code](https://github.com/miaoyuchun/InfoRM)
+&emsp;&emsp;**First author** · NeurIPS 2024 · <b><font color="red">130+ citations</font></b> · [Paper](https://nips.cc/virtual/2024/poster/96739) · [Code](https://github.com/miaoyuchun/InfoRM)
 
 [5] <span style="color: #0D4884;">Information-Theoretic Latent Space Modeling for Robust RLHF under Imperfect Human Feedback</span><br>
 &emsp;&emsp;**First author** · Under review · [Paper](https://arxiv.org/abs/2510.13694) · [Code](https://github.com/miaoyuchun/InfoRM)
 
 [6] <span style="color: #0D4884;">HyperSIGMA: Hyperspectral Intelligence Comprehension Foundation Model</span><br>
-&emsp;&emsp;**Co-first author** · IEEE TPAMI 2025 · **ESI Hot Paper (Top 0.1%)** · **350+ citations** · [Paper](https://ieeexplore.ieee.org/document/10949864) · [Code](https://github.com/WHU-Sigma/HyperSIGMA)
+&emsp;&emsp;**Co-first author** · IEEE TPAMI 2025 · <b><font color="red">ESI Hot Paper (Top 0.1%)</font></b> · **350+ citations** · [Paper](https://ieeexplore.ieee.org/document/10949864) · [Code](https://github.com/WHU-Sigma/HyperSIGMA)
 
-[7] <span style="color: #0D4884;">PluginRSI: Recursive Improvement of Agent Harnesses with Reusable Plugins</span><br>
-&emsp;&emsp;**Second author** · Under review · [Paper](https://huggingface.co/papers/2609.32423)
+[7] <span style="color: #0D4884;">DDS2M: Self-Supervised Denoising Diffusion Spatio-Spectral Model for Hyperspectral Image Restoration</span><br>
+&emsp;&emsp;**First author** · ICCV 2023 · <b><font color="red">110+ citations</font></b> · [Paper](https://openaccess.thecvf.com/content/ICCV2023/html/Miao_DDS2M_Self-Supervised_Denoising_Diffusion_Spatio-Spectral_Model_for_Hyperspectral_Image_Restoration_ICCV_2023_paper.html) · [Code](https://github.com/miaoyuchun/DDS2M)
 
-[8] <span style="color: #0D4884;">Skill1: Unified evolution of skill-augmented agents via reinforcement learning</span><br>
-&emsp;&emsp;**Fourth author** · Under review · [Paper](https://arxiv.org/abs/2605.06130)
-
-[9] <span style="color: #0D4884;">AD-GRPO: Associative Diversity-Aware GRPO for Multimodal Reasoning</span><br>
-&emsp;&emsp;**Second author** · Under review
-
-[10] <span style="color: #0D4884;">AMIA: Automatic Masking and Joint Intention Analysis Makes LVLMs Robust Jailbreak Defenders</span><br>
-&emsp;&emsp;**Second author** · EMNLP 2025 · [Paper](https://aclanthology.org/2025.findings-emnlp.651/)
-
-[11] <span style="color: #0D4884;">DDS2M: Self-Supervised Denoising Diffusion Spatio-Spectral Model for Hyperspectral Image Restoration</span><br>
-&emsp;&emsp;**First author** · ICCV 2023 · **110+ citations** · [Paper](https://openaccess.thecvf.com/content/ICCV2023/html/Miao_DDS2M_Self-Supervised_Denoising_Diffusion_Spatio-Spectral_Model_for_Hyperspectral_Image_Restoration_ICCV_2023_paper.html) · [Code](https://github.com/miaoyuchun/DDS2M)
-
-[12] <span style="color: #0D4884;">Snapshot Compressive Imaging Using Domain-Factorized Deep Video Prior</span><br>
+[8] <span style="color: #0D4884;">Snapshot Compressive Imaging Using Domain-Factorized Deep Video Prior</span><br>
 &emsp;&emsp;**First author** · IEEE TCI 2023 · [Paper](https://ieeexplore.ieee.org/abstract/document/10388408) · [Code](https://github.com/miaoyuchun/FactorDVP-T)
 
-[13] <span style="color: #0D4884;">Hyperspectral Denoising Using Unsupervised Disentangled Spatiospectral Deep Priors</span><br>
+[9] <span style="color: #0D4884;">Hyperspectral Denoising Using Unsupervised Disentangled Spatiospectral Deep Priors</span><br>
 &emsp;&emsp;**First author** · IEEE TGRS 2022 · [Paper](https://arxiv.org/abs/2102.12310) · [Code](https://github.com/miaoyuchun/DS2DP)
-
-[14] <span style="color: #0D4884;">Uncertainty-Aware Unsupervised Image Deblurring with Deep Residual Prior</span><br>
-&emsp;&emsp;**Fifth author** · CVPR 2023 · [Paper](https://openaccess.thecvf.com/content/CVPR2023/papers/Tang_Uncertainty-Aware_Unsupervised_Image_Deblurring_With_Deep_Residual_Prior_CVPR_2023_paper.pdf) · [Code](https://github.com/xl-tang3/UAUDeblur)
-
-[15] <span style="color: #0D4884;">PHDMamba: Progressive Hybrid Mamba for Hyperspectral Image Classification</span><br>
-&emsp;&emsp;**Fifth author** · IEEE GRSL 2025 · [Paper](https://ieeexplore.ieee.org/abstract/document/11222630) · [Code](https://github.com/YichuXu/PHDMamba)
-
-[16] <span style="color: #0D4884;">Complex Video Completion Fusing Low-Rank Background and Deep Foreground Priors</span><br>
-&emsp;&emsp;**Fourth author** · IEEE SPL 2022 · [Paper](https://ieeexplore.ieee.org/abstract/document/10024411)
 
 
 # 🎖 Honors and Awards
