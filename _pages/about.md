@@ -95,7 +95,7 @@ My research focuses on understanding and improving the **stability of reinforcem
     Supervised by <a href="https://scholar.google.com/citations?user=88Zs8pAAAAAJ&hl=zh-CN" target="_blank">Xile Zhao</a>.
 
 # 💻 Internships
-- <b>LongCat Team (Agent), Meituan</b>, January 2026 -- Present <br>
+- <b>LongCat Team (Agent), Meituan</b>, January 2026 -- December 2026 <br>
   Research Intern on Agentic RL (<b><font color="red">Beidou Program</font></b>), advised by <a href="" target="_blank">Qi Gu</a>.
 - <b>A Generative AI Research Startup</b>, April 2023 -- October 2025 <br>
   Research Intern on LLM Alignment, advised by <a href="http://liamding.cc/" target="_blank">Liang Ding</a>.
