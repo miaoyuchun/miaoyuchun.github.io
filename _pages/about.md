@@ -75,7 +75,7 @@ My research focuses on understanding and improving the **stability of reinforcem
 
 # 🎖 Honors and Awards
 - Fundamental Research Project for Young Professional from NSFC, 2025 December <br>
-    (<b><font color="red">主持</font></b>国家自然科学基金青年学生基础研究项目（博士研究生), <b><a href="https://sigma.whu.edu.cn/info/1051/4351.htm">Link</a></b>)
+    (<b><font color="red">主持</font></b>国家自然科学基金青年学生基础研究项目(博士研究生), <b><a href="https://sigma.whu.edu.cn/info/1051/4351.htm">Link</a></b>)
 - China Remote Sensing Outstanding Achievement First-Class Prize, 2025 December <br>
     (中国遥感优秀成果<b><font color="red">一等奖</font></b>, <b><a href="https://sigma.whu.edu.cn/info/1051/4361.htm">Link</a></b>)
 - National Scholarship, Ministry of Education of China, 2025 October <br>
