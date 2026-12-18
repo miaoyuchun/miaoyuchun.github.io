@@ -19,7 +19,7 @@ redirect_from:
 
 I am a Ph.D. student at Wuhan University (WHU), advised by [Prof. Lefei Zhang](https://scholar.google.ch/citations?user=BLKHwNwAAAAJ&hl=en), with an expected graduation date of December 2027. I am currently a research intern with the LongCat Team (Agent) at Meituan through the Beidou Program, working on reinforcement learning for large language models and agents. I have also been fortunate to work with [Dr. Sen Zhang](https://scholar.google.com/citations?user=-bJJNV0AAAAJ&hl=zh-CN), [Dr. Liang Ding](https://scholar.google.com/citations?user=lFCLvOAAAAAJ&hl=en), and [Prof. Dacheng Tao](https://scholar.google.com/citations?user=RwlJNLcAAAAJ&hl=en). Previously, I received my bachelor's degree in Mathematics and Applied Mathematics from the University of Electronic Science and Technology of China (UESTC) in 2022, advised by [Prof. Xile Zhao](https://scholar.google.com/citations?user=88Zs8pAAAAAJ&hl=zh-CN). I am sincerely grateful to all my mentors for their invaluable guidance, support, and inspiration throughout my academic journey.
 
-I have authored or co-authored 20 papers, including work published in top-tier international journals and conferences such as IEEE TPAMI, ICML, NeurIPS, CVPR, ICCV, and EMNLP, as well as manuscripts currently under review. My research has received **1,200+ citations** on [Google Scholar](https://scholar.google.com/citations?user=-ec3mwUAAAAJ). In addition, I am supported by the Fundamental Research Project for Young Professional from NSFC (国自然博士生基金, [PR](https://sigma.whu.edu.cn/info/1051/4351.htm)). I have also received several honors, including the China Remote Sensing Outstanding Achievement First-Class Prize (2025 中国遥感优秀成果一等奖, [PR](https://sigma.whu.edu.cn/info/1051/4361.htm)) and the VALSE 2025 Popular Poster Award (VALSE 2025人气海报奖, [PR](https://mp.weixin.qq.com/s/jYDntHR05zu0YG9lMonYlQ)). 
+I have authored or co-authored 20 papers, including work published in top-tier international journals and conferences such as IEEE TPAMI, ICML, NeurIPS, ICLR, CVPR, ICCV, and EMNLP, as well as manuscripts currently under review. My research has received **1,200+ citations** on [Google Scholar](https://scholar.google.com/citations?user=-ec3mwUAAAAJ). In addition, I am supported by the Fundamental Research Project for Young Professional from NSFC (国自然博士生基金, [PR](https://sigma.whu.edu.cn/info/1051/4351.htm)). I have also received several honors, including the China Remote Sensing Outstanding Achievement First-Class Prize (2025 中国遥感优秀成果一等奖, [PR](https://sigma.whu.edu.cn/info/1051/4361.htm)) and the VALSE 2025 Popular Poster Award (VALSE 2025人气海报奖, [PR](https://mp.weixin.qq.com/s/jYDntHR05zu0YG9lMonYlQ)). 
 
 My research focuses on understanding and improving the **stability of reinforcement learning for large language models through the lens of its underlying mechanisms**, progressing from **RLHF to RLVR and long-horizon RL**. My work also extends to **asynchronous RL systems**, **multi-agent systems**, **agent harness self-improvement**, and **safety**. Previously, I worked on tensor modeling and computation, high-dimensional image processing, and remote sensing.
 
@@ -27,6 +27,7 @@ My research focuses on understanding and improving the **stability of reinforcem
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 One paper has been accepted by ICLR 2027.
 - *2026.09*: &nbsp;🎉🎉 One paper has been accepted by NeurIPS 2026.
 - *2026.05*: &nbsp;🎉🎉 HyperSIGMA was selected as an ESI Hot Paper (Top 0.1%).
 - *2025.12*: &nbsp;🎉🎉 I was supported by the Fundamental Research Project for Young Professional from NSFC (国家自然科学基金博士生专项).
@@ -46,7 +47,7 @@ My research focuses on understanding and improving the **stability of reinforcem
 # 📝 Selected Publications 
 
 [1] <span style="color: #0D4884;">When to Stop Reusing: Dynamic Gradient Gating for Sample-Efficient RLVR</span><br>
-&emsp;&emsp;**First author** · ICLR 2027 Under Review (<b><font color="red">Rating: 334</font></b>) · [Paper](https://arxiv.org/abs/2605.19425)
+&emsp;&emsp;**First author** · ICLR 2027 (<b><font color="red">Rating: 334</font></b>) · [Paper](https://arxiv.org/abs/2605.19425)
 
 [2] <span style="color: #0D4884;">DORA: A Scalable Asynchronous Reinforcement Learning System for Language Model Training</span><br>
 &emsp;&emsp;**Co-first author** · NeurIPS 2026 · <b><font color="red">Deployed in LongCat production training</font></b> · [Paper](https://arxiv.org/abs/2604.26256)
@@ -95,10 +96,12 @@ My research focuses on understanding and improving the **stability of reinforcem
     Supervised by <a href="https://scholar.google.com/citations?user=88Zs8pAAAAAJ&hl=zh-CN" target="_blank">Xile Zhao</a>.
 
 # 💻 Internships
+- <b>Qwen Team (Coding Agent), Alibaba</b>, December 2026 -- Present <br>
+  Intern on Coding Agent RL, advised by <a href="" target="_blank">Peng Wang</a>.
 - <b>LongCat Team (Agent), Meituan</b>, January 2026 -- December 2026 <br>
-  Research Intern on Agentic RL (<b><font color="red">Beidou Program</font></b>), advised by <a href="" target="_blank">Qi Gu</a>.
+  Intern on Agentic RL (<b><font color="red">Beidou Program</font></b>), advised by <a href="https://scholar.google.com/citations?user=22JiCMAAAAAJ&hl=en" target="_blank">Qi Gu</a>.
 - <b>A Generative AI Research Startup</b>, April 2023 -- October 2025 <br>
-  Research Intern on LLM Alignment, advised by <a href="http://liamding.cc/" target="_blank">Liang Ding</a>.
+  Intern on LLM Alignment, advised by <a href="http://liamding.cc/" target="_blank">Liang Ding</a>.
   
 <hr style="margin-top: 3em;">
 
