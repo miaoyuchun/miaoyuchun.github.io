@@ -50,7 +50,7 @@ My research focuses on understanding and improving the **stability of reinforcem
 &emsp;&emsp;**First author** · ICLR 2027 (<b><font color="red">Rating: 334</font></b>) · [Paper](https://arxiv.org/abs/2605.19425)
 
 [2] <span style="color: #0D4884;">DORA: A Scalable Asynchronous Reinforcement Learning System for Language Model Training</span><br>
-&emsp;&emsp;**Co-first author** · NeurIPS 2026 · <b><font color="red">Deployed in LongCat production training</font></b> · [Paper](https://arxiv.org/abs/2604.26256)
+&emsp;&emsp;**Co-first author** · NeurIPS 2026 · <b><font color="red">Deployed in LongCat Production Training</font></b> · [Paper](https://arxiv.org/abs/2604.26256)
 
 [3] <span style="color: #0D4884;">The Energy Loss Phenomenon in RLHF: A New Perspective on Mitigating Reward Hacking</span><br>
 &emsp;&emsp;**First author** · ICML 2025 · [Paper](https://icml.cc/virtual/2025/poster/46294) · [Code](https://github.com/miaoyuchun/Energy-Loss-Phenomenon)
